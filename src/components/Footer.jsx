@@ -13,22 +13,22 @@ function Footer() {
     {
       name: "LinkedIn",
       icon: <Linkedin className="w-4 h-4" />,
-      href: "https://www.linkedin.com/in/ss0807/",
+      href: "https://www.linkedin.com/in/celersneha/",
     },
     {
       name: "Twitter",
       icon: <Twitter className="w-4 h-4" />,
-      href: "https://x.com/SnehaDevs",
+      href: "https://x.com/celersneha",
     },
     {
       name: "Buy me a coffee",
       icon: <Coffee className="w-4 h-4" />,
-      href: "https://buymeacoffee.com/snehadevs",
+      href: "https://buymeacoffee.com/celersneha",
     },
     {
       name: "Email",
       icon: <Mail className="w-4 h-4" />,
-      href: "mailto:snehav2109@gmail.com",
+      href: "mailto:celersneha@gmail.com",
     },
   ];
 
